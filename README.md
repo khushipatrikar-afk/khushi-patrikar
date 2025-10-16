@@ -1,3 +1,3 @@
 # khushi-patrikar
-imageslider
+imageslider,
 Website
